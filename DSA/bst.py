@@ -73,11 +73,11 @@ class BST:
         self.preorder(temp.left)
         self.preorder(temp.right)
 
-    def preorder(self,temp):
+    def postorder(self,temp):
         if temp is None:
             return
-        self.preorder(temp.right)
-        self.preorder(temp.left)
+        self.postorder(temp.left)
+        self.postorder(temp.right)
         print(temp.data,end=' ')
 
 btree = BST()
@@ -90,7 +90,7 @@ btree.inorder(btree.root)
 print()
 btree.preorder(btree.root)
 print()
-btree.preorder(btree.root)
+btree.postorder(btree.root)
 btree.lowest()
 btree.highest()
 print("Total number of nodes:",btree.cnt)

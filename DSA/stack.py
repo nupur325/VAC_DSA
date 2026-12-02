@@ -24,7 +24,6 @@ class Stack:
         while temp is not None:
             print(temp.ticket_id)
             temp = temp.next
-
     def pop(self):
         if self.top is None:
             print("Stack underflow")

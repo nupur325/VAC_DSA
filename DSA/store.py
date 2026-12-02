@@ -65,7 +65,6 @@ class LinkedList:
             print("Quantity:",temp.quantity)
             print("Price:",temp.price)
             print()
-
             temp = temp.next
 
     def highest_price(self):
