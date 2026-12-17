@@ -13,4 +13,4 @@ insert = 0
 for i in range(len(arr)-1,pos,-1):
     arr[i] = arr[i-1]
 arr[pos] = insert
-print(arr)
+print(arr) 
