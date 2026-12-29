@@ -4,6 +4,7 @@ def partition(arr,start,end):
     pivot=arr[end]
     for j in range(start,end):
         if (arr[j]<=pivot):
+            idx+=1
             arr[j],arr[idx]=arr[idx],arr[j]
     idx+=1
     arr[idx],arr[end]=arr[end],arr[idx]

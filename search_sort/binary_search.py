@@ -20,4 +20,4 @@ for i in range(num):
 key = 4
 result =binary_search(arr,key)
 
-print(f"Element is present at index {result}" if result != -1 else "Element is not present in array")
+print(f"Element is present at index {result+1}" if result != -1 else "Element is not present in array")
